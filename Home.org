@@ -6,10 +6,9 @@ This game has many features like
 4. information like birth day and age and name saved for later interactivity
 5. dev options menu with the ablity to boost the rate, exit and change the key bindings, name, price, and clicks per sec of the different clickers.
 6. it has 9 different clickers with name, price, key binding, and clicks per sec all being able to be changed.
-7. it has protected save files in game. you have to answer three security questions in order to pass.
-8. it has a friend code to bypass your questions in case if you forgot you security questions
-9. it has custom identifiers in the save file. it saves a unique id every time it saves.
-10. it saves a time to tell how long it has been since you played (time is saved time away has yet be implemented)
-11. it saves a score so you can beat your high score (high score beating not yet implemented in the game)
+7. it has a friend code to bypass your questions in case if you forgot you security questions
+8. it has custom identifiers in the save file. it saves a unique id every time it saves.
+9. it saves a time to tell how long it has been since you played (time is saved time away has yet be implemented)
+10. it saves a score so you can beat your high score (high score beating not yet implemented in the game)
  
 
