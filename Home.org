@@ -2,9 +2,9 @@ Welcome to the Python-Cookie-Clicker wiki!
 This game has many features like
 1. Custom save files in JSON
 2. Save files are secured by security questions
-3. usernames and accounts are created
+3. user names and accounts are created
 4. information like birth day and age and name saved for later interactivity
-5. dev options menu with the ablity to boost the rate, exit and change the key bindings, name, price, and clicks per sec of the different clickers.
+5. Dev options menu with the ability to boost the rate, exit and change the key bindings, name, price, and clicks per sec of the different clickers.
 6. it has 9 different clickers with name, price, key binding, and clicks per sec all being able to be changed.
 7. it has a friend code to bypass your questions in case if you forgot you security questions
 8. it has custom identifiers in the save file. it saves a unique id every time it saves.
