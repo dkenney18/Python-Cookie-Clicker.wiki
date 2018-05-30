@@ -11,6 +11,7 @@ This game has many features like
 9. it saves a time to tell how long it has been since you played (time is saved time away has yet be implemented)
 10. it saves a score so you can beat your high score (high score beating not yet implemented in the game)
 11. save file saves 57 different variables
+12. also added is relative file paths.
 
  
 
