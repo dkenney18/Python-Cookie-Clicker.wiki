@@ -12,6 +12,7 @@ This game has many features like
 10. it saves a score so you can beat your high score (high score beating not yet implemented in the game)
 11. save file saves 57 different variables
 12. also added is relative file paths.
+13. upcoming is the ability to interact with the program via SMS messaging. This feature is still in testing so it will be out soon. Also upgrades will be worked on and put into the next release.
 
  
 
